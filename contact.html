@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script defer src="https://unpkg.com/swup@4"></script>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />  
+  <title>Contact – n0th1ng Studios</title>
+    <link rel="icon" type="image/x-icon" href="favicon_io/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="favicon_io/apple-touch-icon.png">
+  <link rel="manifest" href="favicon_io/site.webmanifest">  <meta name="description" content="n0th1ng Studios – Kolkata-based multimedia production house specialising in video editing, real-time VFX, Post-Production, LED console operations and event media production." />
+  <meta name="description" content="Get in touch with n0th1ng Studios for your next multimedia project in Kolkata." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-transition">
+  <div id="particles-js"></div>
+  <header class="site-header" id="top">
+  <div class="container flex items-center justify-between py-16">
+    <a href="index.html" class="logo"><img src="assets/website_bg/logo.png" alt="n0th1ng Studios Logo" class="logo-img"></a>
+    
+    <button class="hamburger-btn" id="hamburger-btn" aria-label="Open navigation menu">
+  <i class="fa-solid fa-bars"></i>
+</button>
+<nav class="main-nav" id="main-nav">
+  <div class="mobile-menu-box">
+    <button class="close-btn" id="close-btn" aria-label="Close navigation menu">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <ul class="mobile-nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="team.html" class="nav-link">Our Team</a></li>
+      <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+      <li><a href="member-login.html" class="nav-link">Members</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+     </div>
+  </header>
+
+  <main id="swup" class="transition-fade">
+    <section class="section" id="contact" style="padding-top: 120px;">
+      <div class="container grid contact-grid gap-16">
+        <div>
+          <h2 class="section-title mb-8">Contact Us</h2>
+          <form id="contactForm" action="https://api.web3forms.com/submit" method="POST" class="contact-form flex flex-col gap-8">
+            <input type="hidden" name="access_key" value="431891e1-6316-44cf-91ac-416054e11ffb">
+            <input type="hidden" name="subject" value="New Contact Submission from n0th1ng Studios">
+            <div class="form-group">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" id="name" name="name" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" name="email" class="form-control" required />
+            </div>
+            <div class="form-group">
+              <label for="phone" class="form-label">Contact Number</label>
+              <input type="tel" id="phone" name="phone" class="form-control" pattern="[0-9]{10}" title="Please enter a 10-digit phone number" required/>
+            </div>
+            <div class="form-group">
+              <label for="service" class="form-label">Service Needed</label>
+              <select id="service" name="service" class="form-control" required>
+                <option value="" disabled selected>Select a service</option>
+                <option value="Video Editing & VFX">Video Editing & VFX</option>
+                <option value="Post-Production">Post-Production</option>
+                <option value="Film Making">Film Making</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Printing Services">Printing Services</option>
+                <option value="Aftermovies & Event Recaps">Aftermovies & Event Recaps</option>
+                <option value="Event Production Support">Event Production Support</option>
+                <option value="VJing & LED Console Management">VJing & LED Console Management</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" rows="4" class="form-control" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Send Message</button>
+            <p id="formStatus" class="status hidden mt-8"></p>
+          </form>
+        </div>
+        <div class="contact-details flex flex-col gap-8">
+          <div class="contact-item"><span class="contact-icon"><i class="fa-solid fa-phone"></i></span> <a href="tel:+918240253854">8240253854</a></div>
+          <div class="contact-item"><span class="contact-icon"><i class="fa-regular fa-envelope"></i></span> <a href="mailto:ceo.nothingstudios@gmail.com">ceo.nothingstudios@gmail.com</a></div>
+          <div class="contact-item"><span class="contact-icon"><i class="fa-regular fa-envelope"></i></span> PR Head: <a href="mailto:pr.head.nothingstudios@gmail.com">pr.head.nothingstudios@gmail.com</a></div>
+          <div class="contact-item"><span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span> <a href="https://www.google.com/maps/place/Kolkata,+West+Bengal" target="_blank" rel="noopener">Kolkata, West Bengal, India</a></div>
+          <div class="contact-item"><span class="contact-icon"><i class="fa-brands fa-whatsapp"></i></span> <a href="https://wa.me/+918240253854" target="_blank" rel="noopener">Chat with us on WhatsApp</a></div>
+          <div class="contact-item"><span class="contact-icon"><i class="fa-brands fa-instagram"></i></span> <a href="https://instagram.com/n0th1ng.studios" target="_blank" rel="noopener">Instagram</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer py-16">
+    <div class="container flex flex-col items-center gap-8 text-center">
+      <a href="index.html" class="logo-foot">n0th1ng Studios</a>
+      <div class="footer-links flex gap-16">
+        <a href="https://instagram.com/n0th1ng.studios" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://youtube.com/playlist?list=PL0WCVM4-1YX2-GfCPilkWm0aTGCzfVWua&si=rhbu7kx5qKvfhvEJ" target="_blank" rel="noopener">YouTube</a>
+      </div>
+      <div class="footer-links gap-16">
+        <a href="Privacy-Policy.html" target="_blank" rel="noopener"><span class="Privacy-Policy">Privacy Policy</span></a>
+      </div>
+      <p class="copyright">© 2025 n0th1ng studios. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@3.1.0/tsparticles.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

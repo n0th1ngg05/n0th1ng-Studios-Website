@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script defer src="https://unpkg.com/swup@4"></script>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />  
+  <title>Portfolio – n0th1ng Studios</title>
+    <link rel="icon" type="image/x-icon" href="favicon_io/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="favicon_io/apple-touch-icon.png">
+  <link rel="manifest" href="favicon_io/site.webmanifest">  <meta name="description" content="n0th1ng Studios – Kolkata-based multimedia production house specialising in video editing, real-time VFX, Post-Production, LED console operations and event media production." />
+  <meta name="description" content="Browse the portfolio of n0th1ng Studios, showcasing our work in video editing, VFX, and event production." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-transition">
+  <div id="particles-js"></div>
+  <header class="site-header" id="top">
+  <div class="container flex items-center justify-between py-16">
+    <a href="index.html" class="logo"><img src="assets/website_bg/logo.png" alt="n0th1ng Studios Logo" class="logo-img"></a>
+    
+    <button class="hamburger-btn" id="hamburger-btn" aria-label="Open navigation menu">
+  <i class="fa-solid fa-bars"></i>
+</button>
+<nav class="main-nav" id="main-nav">
+  <div class="mobile-menu-box">
+    <button class="close-btn" id="close-btn" aria-label="Close navigation menu">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <ul class="mobile-nav-links" id="navLinks">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="about.html" class="nav-link">About</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="team.html" class="nav-link">Our Team</a></li>
+      <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+      <li><a href="member-login.html" class="nav-link">Members</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+  </div>
+</header>
+
+  <main id="swup" class="transition-fade">
+    <section class="section" id="portfolio" style="padding-top: 120px;">
+      <div class="container">
+        <h2 class="section-title text-center mb-8">Our Previous Projects</h2>
+        <div class="portfolio-scroll" id="portfolioScroll">
+          </div>
+      </div>
+      <div class="cta-button-wrapper">
+        <a href="https://www.youtube.com/playlist?list=PL0WCVM4-1YX2-GfCPilkWm0aTGCzfVWua" class="btn btn--primary" target="_blank" rel="noopener">
+            <i class="fa-brands fa-youtube" style="margin-right: 8px;"></i>
+            View Full Showcase on YouTube
+        </a>
+      </div>
+    </section>
+    <section class="section reveal" style="padding-top: 60px; padding-bottom: 80px;">
+      <div class="container interactive-notice-container" id="interactiveNoticeContainer">
+        
+        <div class="gradient-card">
+          <div class="gradient-card-content">
+            <div class="gradient-card-icon">
+              <i class="fa-solid fa-circle-info"></i>
+            </div>
+            <h3>Note</h3>
+            <p>n0th1ng Studios was officially founded in July 2025. Some projects showcased here were created by our founder/consented members before that date and are included to represent the creative direction, experience, and skill that shaped n0th1ng Studios.</p>
+          </div>
+          <div class="gradient-card-overlay-glass"></div>
+          <div class="gradient-card-overlay-noise"></div>
+          <div class="gradient-card-glow-bottom"></div>
+          <div class="gradient-card-glow-central"></div>
+          <div class="gradient-card-border-glow"></div>
+        </div>
+
+        <div class="gradient-card">
+          <div class="gradient-card-content">
+            <div class="gradient-card-icon">
+              <i class="fa-solid fa-gavel"></i>
+            </div>
+            <h3>Disclaimer</h3>
+            <p>Certain visuals and event footage featured here are showcased to represent the creative and technical expertise of n0th1ng Studios. These works illustrate our editing style, direction, and production quality, and do not imply ownership or direct affiliation with the respective events or organizers. All trademarks and event titles remain the property of their respective owners.</p>
+          </div>
+          <div class="gradient-card-overlay-glass"></div>
+          <div class="gradient-card-overlay-noise"></div>
+          <div class="gradient-card-glow-bottom"></div>
+          <div class="gradient-card-glow-central"></div>
+          <div class="gradient-card-border-glow"></div>
+        </div>
+
+      </div>
+    </section>
+    <section class="section reveal" id="testimonials" style="padding-bottom: 20px;">
+      <div class="container">
+        <h2 class="section-title text-center mb-8">Client Testimonials</h2>
+        <div class="testimonials-carousel" id="testimonialsCarousel">
+          <!-- Testimonials injected by JS -->
+        </div>
+      </div>
+    </section>
+    <div id="portfolioModal" class="modal-overlay hidden">
+  <div class="modal-content">
+    <button class="modal-close-btn" aria-label="Close project details">&times;</button>
+    <h2 id="modalClientName" class="modal-title">Client Name</h2>
+    <div id="modalProjectsGrid" class="modal-projects-grid">
+      </div>
+  </div>
+</div>
+<div id="videoModal" class="video-modal-overlay hidden">
+  <div class="video-modal-content">
+    <button id="closeVideoModal" class="video-modal-close-btn">&times;</button>
+    <div id="videoPlayerContainer" class="video-player">
+      </div>
+  </div>
+</div>
+  </main>
+
+  <footer class="site-footer py-16">
+    <div class="container flex flex-col items-center gap-8 text-center">
+      <a href="index.html" class="logo-foot">n0th1ng Studios</a>
+      <div class="footer-links flex gap-16">
+        <a href="https://instagram.com/n0th1ng.studios" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://youtube.com/playlist?list=PL0WCVM4-1YX2-GfCPilkWm0aTGCzfVWua&si=rhbu7kx5qKvfhvEJ" target="_blank" rel="noopener">YouTube</a>
+      </div>
+      <div class="footer-links gap-16">
+        <a href="Privacy-Policy.html" target="_blank" rel="noopener"><span class="Privacy-Policy">Privacy Policy</span></a>
+      </div>
+      <p class="copyright">© 2025 n0th1ng studios. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@3.1.0/tsparticles.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script defer src="https://unpkg.com/swup@4"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />  
+  <title>Employee Dashboard | n0th1ng Studios</title>
+  <link rel="icon" type="image/x-icon" href="favicon_io/favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-transition">
+  <div id="particles-js"></div>
+
+  <header class="site-header">
+    <div class="container flex items-center justify-between py-16">
+      <a href="index.html" class="logo" data-no-swup><img src="assets/website_bg/logo.png" alt="Logo" class="logo-img"></a>
+      
+      <button class="hamburger-btn" id="hamburger-btn"><i class="fa-solid fa-bars"></i></button>
+      <nav class="main-nav" id="main-nav">
+        <div class="mobile-menu-box">
+          <button class="close-btn" id="close-btn"><i class="fa-solid fa-xmark"></i></button>
+          <ul class="mobile-nav-links">
+            <li><button id="logoutBtn" class="nav-link" style="background:none; border:none; cursor:pointer; font-family:inherit; font-size:inherit; color: var(--color-error);">Logout <i class="fa-solid fa-right-from-bracket"></i></button></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+<main id="swup" class="transition-fade">
+    <section class="section team-redesign__hero" id="secureDashboard" style="padding-top: 120px;">
+      <div class="container">
+        
+        <div class="dashboard-header flex justify-between items-center mb-8">
+            <div>
+                <h1 class="team-redesign__hero-title" style="font-size: 2.5rem; margin-bottom: 0;">Command Center</h1>
+                <p class="team-redesign__hero-subtitle" style="text-align: left;">Welcome back, Member.</p>
+            </div>
+            <div class="date-display" style="color: var(--brand-gold); font-family: var(--font-family-mono);">
+                </div>
+        </div>
+
+        <div class="dashboard-grid">
+            
+            <div class="dashboard-sidebar">
+                <button class="dash-nav-btn active" onclick="switchDashTab('notices')">
+                    <i class="fa-solid fa-bell"></i> Notices
+                </button>
+                <button class="dash-nav-btn" onclick="switchDashTab('cold-mail')">
+                    <i class="fa-solid fa-paper-plane"></i> Cold Mail
+                </button>
+                <button class="dash-nav-btn" onclick="switchDashTab('resources')">
+                    <i class="fa-solid fa-folder-open"></i> Assets
+                </button>
+            </div>
+
+            <div class="dashboard-content-area">
+                
+                <div id="tab-notices" class="dash-tab-content active">
+                    <h2 class="dash-section-title">Studio Notices</h2>
+                    <div class="notice-board">
+                        <div class="notice-card">
+                            <div class="notice-header">
+                                <span class="notice-tag urgent">URGENT</span>
+                                <span class="notice-date">Oct 26, 2025</span>
+                            </div>
+                            <h3>ID Card Photos Required</h3>
+                            <p>All core members must submit their passport-size photos for the new CR80 ID cards by Friday.</p>
+                        </div>
+                        <div class="notice-card">
+                            <div class="notice-header">
+                                <span class="notice-tag">INFO</span>
+                                <span class="notice-date">Oct 20, 2025</span>
+                            </div>
+                            <h3>Server Maintenance</h3>
+                            <p>The main render server will be down for maintenance this Sunday from 2 AM to 6 AM.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="tab-cold-mail" class="dash-tab-content">
+                    <div class="mail-composer-container">
+                        <div class="mail-header">
+                            <h2>New Message</h2>
+                            <div class="window-controls">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                        </div>
+                        
+                        <form id="coldMailForm" class="mail-form">
+                            <div class="mail-input-group">
+                                <label>To</label>
+                                <input type="email" name="to_email" placeholder="client@example.com" required>
+                            </div>
+                            
+                            <div class="mail-input-group toggle-row">
+                                <span class="toggle-cc-bcc" onclick="toggleCcBcc()">Cc/Bcc</span>
+                            </div>
+
+                            <div id="cc-bcc-fields" class="hidden">
+                                <div class="mail-input-group">
+                                    <label>Cc</label>
+                                    <input type="email" name="cc_email" placeholder="Copy to...">
+                                </div>
+                                <div class="mail-input-group">
+                                    <label>Bcc</label>
+                                    <input type="email" name="bcc_email" placeholder="Hidden copy...">
+                                </div>
+                            </div>
+
+                            <div class="mail-input-group">
+                                <label>Subject</label>
+                                <input type="text" name="subject" placeholder="Project Proposal / Inquiry" required>
+                            </div>
+
+                            <div class="editor-toolbar">
+                                <button type="button" onclick="formatDoc('bold')" title="Bold"><i class="fa-solid fa-bold"></i></button>
+                                <button type="button" onclick="formatDoc('italic')" title="Italic"><i class="fa-solid fa-italic"></i></button>
+                                <button type="button" onclick="formatDoc('insertUnorderedList')" title="List"><i class="fa-solid fa-list-ul"></i></button>
+                                <button type="button" onclick="addLink()" title="Link"><i class="fa-solid fa-link"></i></button>
+                            </div>
+
+                            <div class="mail-body-wrapper">
+                                <div id="mail-editor" class="mail-body-editor" contenteditable="true"></div>
+                                <input type="hidden" name="message_html" id="hidden-message-input">
+                            </div>
+
+                            <div id="attachment-preview-area" class="attachment-area"></div>
+
+                            <div class="mail-footer">
+                                <div class="footer-left">
+                                    <button type="submit" class="btn btn--primary send-btn">
+                                        Send <i class="fa-solid fa-paper-plane"></i>
+                                    </button>
+                                    
+                                    <label for="file-upload" class="attach-btn" title="Attach files">
+                                        <i class="fa-solid fa-paperclip"></i>
+                                    </label>
+                                    <input type="file" id="file-upload" multiple hidden>
+                                    
+                                    <button type="button" class="icon-btn" onclick="document.getElementById('image-insert-input').click()" title="Insert Image">
+                                        <i class="fa-regular fa-image"></i>
+                                    </button>
+                                    <input type="file" id="image-insert-input" accept="image/*" hidden>
+
+                                    <button type="button" class="icon-btn" onclick="addLink()" title="Insert Link">
+                                        <i class="fa-solid fa-link"></i>
+                                    </button>
+                                </div>
+                                <div class="footer-right">
+                                    <button type="button" class="icon-btn delete-btn" onclick="clearMailForm()"><i class="fa-regular fa-trash-can"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <div id="tab-resources" class="dash-tab-content">
+                    <h2 class="dash-section-title">Assets & Links</h2>
+                    <p style="color: #888;">Coming soon...</p>
+                </div>
+
+            </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="site-footer py-16">
+    <div class="container flex flex-col items-center gap-8 text-center">
+      <div class="footer-links flex gap-16">
+        <a href="https://instagram.com/n0th1ng.studios" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://youtube.com" target="_blank" rel="noopener">YouTube</a>
+      </div>
+      <p class="copyright">© 2025 n0th1ng Studios. Internal Use Only.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@3.1.0/tsparticles.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script defer src="https://unpkg.com/swup@4"></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />  
+  <title>Member Access | n0th1ng Studios</title>
+  <link rel="icon" type="image/x-icon" href="favicon_io/favicon.ico">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-transition">
+  <div id="particles-js"></div>
+
+  <header class="site-header" id="top">
+    <div class="container flex items-center justify-between py-16">
+      <a href="index.html" class="logo"><img src="assets/website_bg/logo.png" alt="n0th1ng Studios Logo" class="logo-img"></a>
+      <button class="hamburger-btn" id="hamburger-btn"><i class="fa-solid fa-bars"></i></button>
+      <nav class="main-nav" id="main-nav">
+        <div class="mobile-menu-box">
+          <button class="close-btn" id="close-btn"><i class="fa-solid fa-xmark"></i></button>
+          <ul class="mobile-nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="team.html" class="nav-link">Our Team</a></li>
+            <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+            <li><a href="member-login.html" class="nav-link active">Members</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="swup" class="transition-fade">
+    <section class="section flex items-center justify-center" style="min-height: 80vh;">
+      <div class="container">
+        <div class="login-card reveal">
+          <h2 class="section-title text-center" style="margin-bottom: 1rem;">Restricted Access</h2>
+          <p class="text-center" style="color: var(--color-text-secondary); margin-bottom: 2rem;">
+            Enter your employee PIN/Password to access the studio resources.
+          </p>
+          
+          <form id="memberLoginForm" class="login-form">
+            <div class="form-group">
+              <input type="password" id="accessPin" class="form-control text-center" placeholder="• • • • • • • •" required>
+            </div>
+            <div id="loginMessage" class="status hidden mb-8 text-center" style="margin-top: 1rem;"></div>
+            <button type="submit" class="btn btn--primary btn--full-width" style="margin-top: 2rem;">Access Dashboard</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer py-16">
+    <div class="container flex flex-col items-center gap-8 text-center">
+      <p class="copyright">© 2025 n0th1ng Studios. Internal Use Only.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@3.1.0/tsparticles.bundle.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

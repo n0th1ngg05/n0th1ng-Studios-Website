@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script defer src="https://unpkg.com/swup@4"></script>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore the comprehensive services offered by n0th1ng Studios, including video editing, VFX, post-production, event media coverage, and more.">
+  <title>Our Services – n0th1ng Studios</title>
+
+  <link rel="icon" type="image/x-icon" href="favicon_io/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="favicon_io/apple-touch-icon.png">
+  <link rel="manifest" href="favicon_io/site.webmanifest">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div id="particles-js"></div>
+
+  <header class="site-header" id="top">
+    <div class="container flex items-center justify-between py-16">
+      <a href="index.html" class="logo"><img src="assets/website_bg/logo.png" alt="n0th1ng Studios Logo" class="logo-img"></a>
+      <button class="hamburger-btn" id="hamburger-btn" aria-label="Open navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav class="main-nav" id="main-nav">
+        <div class="mobile-menu-box">
+          <button class="close-btn" id="close-btn" aria-label="Close navigation menu">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+          <ul class="mobile-nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="team.html" class="nav-link">Our Team</a></li>
+            <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+            <li><a href="member-login.html" class="nav-link">Members</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="swup" class="transition-fade">
+    <div class="interactive-services-container">
+      <div class="service-viewport">
+        </div>
+      <nav class="service-nav">
+        <div class="container">
+          </div>
+      </nav>
+    </div>
+
+    <section class="cta-deck-section container text-center reveal">
+      <h2 class="cta-deck__title">Want the Full Picture?</h2>
+      <p class="cta-deck__text">Explore our comprehensive studio deck for an in-depth look at our capabilities, past projects, and creative philosophy.</p>
+      <button id="openDeckBtn" class="btn btn--primary btn--lg">
+          <i class="fas fa-eye" style="margin-right: 8px;"></i> View Our Studio Deck
+      </button>
+    </section>
+    
+    <hr class="team-divider">
+
+    <section class="partners-section-redesigned container reveal">
+      <h2 class="section-title text-center" style="color: var(--color-text-secondary); font-weight: var(--font-weight-normal);">Our Trusted Partners</h2>
+      <div class="partners-grid-redesigned" id="partnersGrid">
+          </div>
+    </section>
+
+    <hr class="team-divider">
+  </main>
+
+  <footer class="site-footer py-16">
+    <div class="container flex flex-col items-center gap-8 text-center">
+      <a href="index.html" class="logo-foot">n0th1ng Studios</a>
+      <div class="footer-links flex gap-16">
+        <a href="https://instagram.com/n0th1ng.studios" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://youtube.com/playlist?list=PL0WCVM4-1YX2-GfCPilkWm0aTGCzfVWua&si=rhbu7kx5qKvfhvEJ" target="_blank" rel="noopener">YouTube</a>
+      </div>
+      <div class="footer-links gap-16">
+        <a href="Privacy-Policy.html" target="_blank" rel="noopener"><span class="Privacy-Policy">Privacy Policy</span></a>
+      </div>
+      <p class="copyright">© 2025 n0th1ng studios. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/tsparticles@3.1.0/tsparticles.bundle.min.js"></script>
+  <script src="app.js"></script>
+
+  <div id="deckModal" class="modal-overlay hidden">
+    <div class="deck-modal-content">
+      <button class="modal-close-btn">&times;</button>
+      <button id="deck-arrow-prev" class="deck-arrow deck-arrow--prev"><i class="fas fa-chevron-left"></i></button>
+      <button id="deck-arrow-next" class="deck-arrow deck-arrow--next"><i class="fas fa-chevron-right"></i></button>
+      <div id="deck-image-container" class="deck-image-viewer">
+        <img id="deck-image" src="" alt="Studio Deck Page">
+      </div>
+      <div class="deck-modal-footer deck-controls">
+        <button id="deck-prev" class="btn btn--secondary btn--sm">Previous</button>
+        <span>Page: <span id="deck-page-num"></span> / <span id="deck-page-count"></span></span>
+        <button id="deck-next" class="btn btn--secondary btn--sm">Next</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
